@@ -1,0 +1,23 @@
+body{
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+header{
+    
+
+    background-color: rgb(234, 113, 113);
+    color: white;
+}
+
+section{
+    background-color: black;
+    
+}
+
+footer{
+    text-align: left;
+}
+
+
+}
